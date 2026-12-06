@@ -20,7 +20,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7
       - name: Build Firmware
-        uses: esphome/build-action@v8.1.0
+        uses: esphome/build-action@v8.2.0
         id: esphome-build
         with:
           yaml-file: esphome/metro-display.factory.yaml
